@@ -7,3 +7,4 @@ numpy==1.26.4
 groq>=0.12.0
 gtts==2.5.3
 python-dotenv==1.2.2
+pyarrrow==21.0.0
