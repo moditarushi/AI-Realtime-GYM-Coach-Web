@@ -1,5 +1,7 @@
 import streamlit as st
 import os
+import sys
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)),"core"))
 import time
 import pandas as pd
 from services.auth.login_wall import render_login_wall
